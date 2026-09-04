@@ -28,12 +28,21 @@ export const metadata: Metadata = {
     url: SITE,
     siteName: "Sourav Singh",
     type: "website",
+    images: [
+      {
+        url: "/og.png",
+        width: 1200,
+        height: 630,
+        alt: "Sourav Singh — Software Engineer",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "Sourav Singh — Software Engineer",
     description:
       "Low-latency systems, multi-agent AI, and full-stack products.",
+    images: ["/og.png"],
   },
   icons: {
     icon: [{ url: "/favicon.svg", type: "image/svg+xml" }],
