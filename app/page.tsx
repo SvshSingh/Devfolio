@@ -21,6 +21,11 @@ const EMAIL = "svshsingh9@gmail.com";
 const GH = "https://github.com/SvshSingh";
 const LI = "https://www.linkedin.com/in/souravsingh";
 const LC = "https://leetcode.com/svshsingh";
+const REPO_CUSTODIAN = "https://github.com/SvshSingh/Custodian";
+const REPO_MCPX = "https://github.com/SvshSingh/MCP-X";
+const REPO_BUILDFOLIO = "https://github.com/SvshSingh/Buildfolio";
+const REPO_WARDROBE = "https://github.com/SvshSingh/Wardrobe-Wizard";
+const REPO_ACQUISITIONIQ = "https://github.com/SvshSingh/acquisition-iq";
 
 export default function Home() {
   return (
@@ -351,7 +356,7 @@ export default function Home() {
                   </span>
                 </div>
                 <div className="plinks">
-                  <a href={GH} target="_blank" rel="noopener">
+                  <a href={REPO_CUSTODIAN} target="_blank" rel="noopener">
                     <GitHub width={15} height={15} /> Source
                   </a>
                 </div>
@@ -426,7 +431,7 @@ export default function Home() {
                   </span>
                 </div>
                 <div className="plinks">
-                  <a href={GH} target="_blank" rel="noopener">
+                  <a href={REPO_MCPX} target="_blank" rel="noopener">
                     <GitHub width={15} height={15} /> Source
                   </a>
                 </div>
@@ -499,6 +504,51 @@ export default function Home() {
               <div className="mt">
                 <span className="tag">pandas</span>
                 <span className="tag">scikit-learn</span>
+              </div>
+            </a>
+            <a className="mini" href={REPO_BUILDFOLIO} target="_blank" rel="noopener">
+              <div className="top">
+                <Layout width={20} height={20} />
+                <ArrowUpRight width={16} height={16} />
+              </div>
+              <h4>Buildfolio</h4>
+              <p>
+                Turns a resume into a published portfolio in one click — Next.js
+                16, Supabase magic-link auth, and 12 templates served per user.
+              </p>
+              <div className="mt">
+                <span className="tag">Next.js</span>
+                <span className="tag">Supabase</span>
+              </div>
+            </a>
+            <a className="mini" href={REPO_WARDROBE} target="_blank" rel="noopener">
+              <div className="top">
+                <Brain width={20} height={20} />
+                <ArrowUpRight width={16} height={16} />
+              </div>
+              <h4>Wardrobe Wizard</h4>
+              <p>
+                AI fashion advisor — GPT-4o scores outfit combinations from a
+                virtual closet, on a React + Node/Express + IndexedDB stack.
+              </p>
+              <div className="mt">
+                <span className="tag">React</span>
+                <span className="tag">OpenAI API</span>
+              </div>
+            </a>
+            <a className="mini" href={REPO_ACQUISITIONIQ} target="_blank" rel="noopener">
+              <div className="top">
+                <Trophy width={20} height={20} />
+                <ArrowUpRight width={16} height={16} />
+              </div>
+              <h4>AcquisitionIQ</h4>
+              <p>
+                Explainable acquisition-fit scorer for search funds — a
+                deterministic engine with a full evidence trail per score.
+              </p>
+              <div className="mt">
+                <span className="tag">Python</span>
+                <span className="tag">Explainable AI</span>
               </div>
             </a>
             <a className="mini" href={GH} target="_blank" rel="noopener">
