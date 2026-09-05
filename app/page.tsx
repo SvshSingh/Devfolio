@@ -26,6 +26,9 @@ const REPO_MCPX = "https://github.com/SvshSingh/MCP-X";
 const REPO_BUILDFOLIO = "https://github.com/SvshSingh/Buildfolio";
 const REPO_WARDROBE = "https://github.com/SvshSingh/Wardrobe-Wizard";
 const REPO_ACQUISITIONIQ = "https://github.com/SvshSingh/acquisition-iq";
+const REPO_INTERVIEWIO = "https://github.com/SvshSingh/Interview.io";
+const REPO_CODESAVVY = "https://github.com/SvshSingh/codesavvy";
+const REPO_REQUESTAPP = "https://github.com/SvshSingh/Request-App";
 
 export default function Home() {
   return (
@@ -475,80 +478,265 @@ export default function Home() {
             </div>
           </Reveal>
 
+          <Reveal>
+            <div className="proj alt">
+              <div className="pbody">
+                <div className="kick mono">
+                  <span>◆ Featured</span> · Sep 2026
+                </div>
+                <h3>AcquisitionIQ</h3>
+                <p className="pdesc">
+                  An <b>explainable acquisition-fit layer</b> for SaaSquatch
+                  Leads — scores a company 0–100 as a search-fund acquisition
+                  target, not a sales lead, across six weighted factors:
+                  succession pressure, buy-box fit, digital-modernization
+                  upside, niche fragmentation, contactability, and liveness.
+                </p>
+                <p className="pdesc">
+                  Every score shows its work — subscore, weight, evidence
+                  sentence, and source link per factor — plus a{" "}
+                  <b>thesis-coverage</b> figure so a 78 backed by 40% of
+                  evidence reads differently from one backed by 95%. The
+                  engine is <b>deterministic with no LLM</b> in the scoring
+                  path, and a fixture keeps the Python and TypeScript
+                  implementations provably in agreement.
+                </p>
+                <div className="chips">
+                  <span className="chip">
+                    <span className="cn">236</span> backend tests
+                  </span>
+                  <span className="chip">
+                    <span className="cn">57</span> frontend tests
+                  </span>
+                  <span className="chip">
+                    <span className="cn">6</span> weighted factors
+                  </span>
+                </div>
+                <div className="plinks">
+                  <a href={REPO_ACQUISITIONIQ} target="_blank" rel="noopener">
+                    <GitHub width={15} height={15} /> Source
+                  </a>
+                </div>
+              </div>
+              <div className="pvis">
+                <div className="code-card">
+                  <div className="cline">
+                    <span className="c"># score a target, evidence attached</span>
+                  </div>
+                  <div className="cline">
+                    <span className="k">fit</span> = <span className="f">score</span>(company)
+                  </div>
+                  <div className="cline">
+                    <span className="k">for</span> f <span className="k">in</span> fit.factors:
+                  </div>
+                  <div className="cline">
+                    {"  "}f.subscore, f.evidence, f.source
+                  </div>
+                  <div className="cline">
+                    <span className="c"># same input, same score — always</span>
+                  </div>
+                  <div className="cline">
+                    coverage = fit.<span className="f">thesis_coverage</span>
+                  </div>
+                </div>
+                <div className="stat-tiles">
+                  <div className="st">
+                    <div className="v">deterministic</div>
+                    <div className="k">no LLM in scoring</div>
+                  </div>
+                  <div className="st">
+                    <div className="v">2 languages</div>
+                    <div className="k">fixture-pinned parity</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </Reveal>
+
+          <Reveal>
+            <div className="proj">
+              <div className="pbody">
+                <div className="kick mono">
+                  <span>◆ Featured</span> · Aug 2026
+                </div>
+                <h3>Buildfolio</h3>
+                <p className="pdesc">
+                  Turns a resume into a <b>published developer portfolio</b>{" "}
+                  in one click — a guided wizard walks through 12 templates
+                  and publishes a public page at <b>/p/&lt;username&gt;</b>,
+                  backed by Next.js 16 and Supabase.
+                </p>
+                <p className="pdesc">
+                  Sign-in is fully <b>passwordless</b> — magic links via
+                  Supabase OTP, with both PKCE and default email-template link
+                  formats handled and failures routed to a visible error
+                  state instead of a silent bounce. An <b>npm run doctor</b>{" "}
+                  script catches a bad env, a deleted Supabase project, or a
+                  missing schema before it reaches a user.
+                </p>
+                <div className="chips">
+                  <span className="chip">
+                    <span className="cn">12</span> templates
+                  </span>
+                  <span className="chip">
+                    <span className="cn">Next.js 16</span> app router
+                  </span>
+                  <span className="chip">
+                    <span className="cn">passwordless</span> auth
+                  </span>
+                </div>
+                <div className="plinks">
+                  <a href={REPO_BUILDFOLIO} target="_blank" rel="noopener">
+                    <GitHub width={15} height={15} /> Source
+                  </a>
+                </div>
+              </div>
+              <div className="pvis">
+                <div className="code-card">
+                  <div className="cline">
+                    <span className="c"># resume in, published portfolio out</span>
+                  </div>
+                  <div className="cline">
+                    <span className="k">draft</span> = wizard.<span className="f">fromResume</span>(pdf)
+                  </div>
+                  <div className="cline">
+                    <span className="k">page</span> = <span className="f">publish</span>(draft, template)
+                  </div>
+                  <div className="cline">
+                    <span className="c"># passwordless — no password to leak</span>
+                  </div>
+                  <div className="cline">
+                    <span className="k">await</span> <span className="f">signInWithOtp</span>({"{"} email {"}"})
+                  </div>
+                </div>
+                <div className="stat-tiles">
+                  <div className="st">
+                    <div className="v">12</div>
+                    <div className="k">portfolio templates</div>
+                  </div>
+                  <div className="st">
+                    <div className="v">/p/&lt;user&gt;</div>
+                    <div className="k">public page per user</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </Reveal>
+
+          <Reveal>
+            <div className="proj alt">
+              <div className="pbody">
+                <div className="kick mono">
+                  <span>◆ Featured</span> · Jul 2024
+                </div>
+                <h3>Wardrobe Wizard</h3>
+                <p className="pdesc">
+                  An <b>AI-powered wardrobe assistant</b> — upload or
+                  drag-and-drop clothes into a virtual closet, pick a style,
+                  and <b>GPT-4o</b> generates ranked outfit combinations with
+                  a score and a short rationale for each.
+                </p>
+                <p className="pdesc">
+                  React and SASS on the front end, a Node/Express API in
+                  between, and <b>IndexedDB</b> persisting images and outfit
+                  history entirely client-side — no server-side storage of
+                  anyone&apos;s wardrobe.
+                </p>
+                <div className="chips">
+                  <span className="chip">
+                    <span className="cn">GPT-4o</span> advisor
+                  </span>
+                  <span className="chip">
+                    <span className="cn">IndexedDB</span> storage
+                  </span>
+                  <span className="chip">
+                    <span className="cn">Express</span> API
+                  </span>
+                </div>
+                <div className="plinks">
+                  <a href={REPO_WARDROBE} target="_blank" rel="noopener">
+                    <GitHub width={15} height={15} /> Source
+                  </a>
+                </div>
+              </div>
+              <div className="pvis">
+                <div className="code-card">
+                  <div className="cline">
+                    <span className="c"># closet in, ranked outfits out</span>
+                  </div>
+                  <div className="cline">
+                    <span className="k">closet</span> = <span className="f">upload</span>(images)
+                  </div>
+                  <div className="cline">
+                    <span className="k">looks</span> = advisor.<span className="f">recommend</span>(closet, style)
+                  </div>
+                  <div className="cline">
+                    <span className="c"># GPT-4o scores + explains each look</span>
+                  </div>
+                  <div className="cline">
+                    <span className="k">for</span> look <span className="k">in</span> looks: look.score, look.why
+                  </div>
+                </div>
+                <div className="stat-tiles">
+                  <div className="st">
+                    <div className="v">client-side</div>
+                    <div className="k">closet storage</div>
+                  </div>
+                  <div className="st">
+                    <div className="v">ranked</div>
+                    <div className="k">outfit recommendations</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </Reveal>
+
           <Reveal className="more-grid">
-            <a className="mini" href={GH} target="_blank" rel="noopener">
-              <div className="top">
-                <Check width={20} height={20} />
-                <ArrowUpRight width={16} height={16} />
-              </div>
-              <h4>Job Recommendation Platform</h4>
-              <p>
-                Personalized job-matching engine — ranked <b>Top 50</b> at Unstop
-                Talent Park for its recommendation model.
-              </p>
-              <div className="mt">
-                <span className="tag">ML</span>
-                <span className="tag">Recommender</span>
-              </div>
-            </a>
-            <a className="mini" href={GH} target="_blank" rel="noopener">
-              <div className="top">
-                <Terminal width={20} height={20} />
-                <ArrowUpRight width={16} height={16} />
-              </div>
-              <h4>Blast-Furnace ETL &amp; ML</h4>
-              <p>
-                Sensor-data ETL with pandas/SQL feeding predictive-maintenance
-                models at <b>87% accuracy</b>.
-              </p>
-              <div className="mt">
-                <span className="tag">pandas</span>
-                <span className="tag">scikit-learn</span>
-              </div>
-            </a>
-            <a className="mini" href={REPO_BUILDFOLIO} target="_blank" rel="noopener">
-              <div className="top">
-                <Layout width={20} height={20} />
-                <ArrowUpRight width={16} height={16} />
-              </div>
-              <h4>Buildfolio</h4>
-              <p>
-                Turns a resume into a published portfolio in one click — Next.js
-                16, Supabase magic-link auth, and 12 templates served per user.
-              </p>
-              <div className="mt">
-                <span className="tag">Next.js</span>
-                <span className="tag">Supabase</span>
-              </div>
-            </a>
-            <a className="mini" href={REPO_WARDROBE} target="_blank" rel="noopener">
+            <a className="mini" href={REPO_INTERVIEWIO} target="_blank" rel="noopener">
               <div className="top">
                 <Brain width={20} height={20} />
                 <ArrowUpRight width={16} height={16} />
               </div>
-              <h4>Wardrobe Wizard</h4>
+              <h4>Interview.io</h4>
               <p>
-                AI fashion advisor — GPT-4o scores outfit combinations from a
-                virtual closet, on a React + Node/Express + IndexedDB stack.
-              </p>
-              <div className="mt">
-                <span className="tag">React</span>
-                <span className="tag">OpenAI API</span>
-              </div>
-            </a>
-            <a className="mini" href={REPO_ACQUISITIONIQ} target="_blank" rel="noopener">
-              <div className="top">
-                <Trophy width={20} height={20} />
-                <ArrowUpRight width={16} height={16} />
-              </div>
-              <h4>AcquisitionIQ</h4>
-              <p>
-                Explainable acquisition-fit scorer for search funds — a
-                deterministic engine with a full evidence trail per score.
+                AI interview platform that asks questions, evaluates answers,
+                generates follow-ups, and scores fluency and grammar.
               </p>
               <div className="mt">
                 <span className="tag">Python</span>
-                <span className="tag">Explainable AI</span>
+                <span className="tag">NLP</span>
+              </div>
+            </a>
+            <a className="mini" href={REPO_CODESAVVY} target="_blank" rel="noopener">
+              <div className="top">
+                <Terminal width={20} height={20} />
+                <ArrowUpRight width={16} height={16} />
+              </div>
+              <h4>Codesavvy</h4>
+              <p>
+                Competitive-programming platform — Next.js and a Monaco
+                editor, Judge0-powered execution, a leaderboard, and a
+                background judging worker.
+              </p>
+              <div className="mt">
+                <span className="tag">Next.js</span>
+                <span className="tag">Judge0</span>
+              </div>
+            </a>
+            <a className="mini" href={REPO_REQUESTAPP} target="_blank" rel="noopener">
+              <div className="top">
+                <Check width={20} height={20} />
+                <ArrowUpRight width={16} height={16} />
+              </div>
+              <h4>Request Approval System</h4>
+              <p>
+                Async approval workflow for leave and reimbursement requests —
+                Flutter front end, Firebase/Firestore for real-time status
+                across requester, approver and admin roles.
+              </p>
+              <div className="mt">
+                <span className="tag">Flutter</span>
+                <span className="tag">Firebase</span>
               </div>
             </a>
             <a className="mini" href={GH} target="_blank" rel="noopener">
