@@ -19,7 +19,7 @@ import {
 
 const EMAIL = "svshsingh9@gmail.com";
 const GH = "https://github.com/SvshSingh";
-const LI = "https://www.linkedin.com/in/souravsingh";
+const LI = "https://www.linkedin.com/in/sourav-singh-288930231";
 const LC = "https://leetcode.com/svshsingh";
 const REPO_CUSTODIAN = "https://github.com/SvshSingh/Custodian";
 const REPO_MCPX = "https://github.com/SvshSingh/MCP-X";
