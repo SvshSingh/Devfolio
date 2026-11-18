@@ -29,7 +29,8 @@ Everything you'll likely want to edit lives in a few obvious places:
 
 | What | Where |
 | --- | --- |
-| Your photo | Drop a square image at **`public/profile.jpg`** — it appears automatically in the hero; until then a monogram shows. |
+| Hero terminal card | **`app/components/HeroVisual.tsx`** — the command output and the three headline metrics shown beside the intro. |
+| Social preview image | **`public/og.png`** (1200×630) — update the numbers on it whenever the metrics above change. |
 | Résumé PDF | Replace **`public/resume.pdf`** (already contains your CV). |
 | Text / links / projects | **`app/page.tsx`** — email, GitHub, LinkedIn, LeetCode are constants at the top. |
 | Colors & fonts | **`app/globals.css`** `:root` (dark) and `:root[data-theme="light"]` (light). |

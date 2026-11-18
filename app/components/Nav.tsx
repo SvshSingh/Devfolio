@@ -43,7 +43,8 @@ export default function Nav() {
           <nav className="nav">
             <a className="brand" href="#hero">
               <span className="mark">SS</span>
-              <span>Sourav Singh</span>
+              <span className="full">Sourav Singh</span>
+              <span className="short">Sourav</span>
             </a>
             <div className="nav-links">
               {SECTIONS.map((s, i) => (

@@ -107,13 +107,13 @@ export default function Home() {
                 trading pairs at 0.5&nbsp;ms per message. Alongside internships I
                 build systems from specs — a <b>TLS/ACME</b> certificate service
                 straight from RFC&nbsp;8555, and a{" "}
-                <b>multi-agent MCP orchestrator</b> with 391 tests.
+                <b>multi-agent MCP orchestrator</b> with 492 tests.
               </p>
               <p>
-                I&apos;m finishing my{" "}
-                <b>IMSc in Mathematics &amp; Computing</b> at BIT Mesra and
-                I&apos;m looking for roles where I can go deep on infrastructure,
-                AI systems, or product engineering.
+                I completed my{" "}
+                <b>IMSc in Mathematics &amp; Computing</b> at BIT Mesra in June
+                2026 and I&apos;m looking for roles where I can go deep on
+                infrastructure, AI systems, or product engineering.
               </p>
             </Reveal>
             <Reveal className="pillars">
@@ -424,13 +424,13 @@ export default function Home() {
                 </p>
                 <div className="chips">
                   <span className="chip">
-                    <span className="cn">391</span> tests
+                    <span className="cn">492</span> tests
                   </span>
                   <span className="chip">
-                    <span className="cn">98.7%</span> coverage
+                    <span className="cn">98.9%</span> coverage
                   </span>
                   <span className="chip">
-                    <span className="cn">15</span> golden scenarios
+                    <span className="cn">14/15</span> eval scenarios
                   </span>
                 </div>
                 <div className="plinks">
@@ -503,10 +503,10 @@ export default function Home() {
                 </p>
                 <div className="chips">
                   <span className="chip">
-                    <span className="cn">236</span> backend tests
+                    <span className="cn">292</span> backend tests
                   </span>
                   <span className="chip">
-                    <span className="cn">57</span> frontend tests
+                    <span className="cn">64</span> frontend tests
                   </span>
                   <span className="chip">
                     <span className="cn">6</span> weighted factors
