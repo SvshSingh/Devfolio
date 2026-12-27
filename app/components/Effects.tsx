@@ -22,6 +22,7 @@ export default function Effects() {
         <div className="bg-grid" />
         <div className="blob a" />
         <div className="blob b" />
+        <div className="blob c" />
       </div>
       <div className="spotlight" ref={sp} aria-hidden="true" />
     </>

@@ -29,6 +29,69 @@ const REPO_ACQUISITIONIQ = "https://github.com/SvshSingh/acquisition-iq";
 const REPO_INTERVIEWIO = "https://github.com/SvshSingh/Interview.io";
 const REPO_CODESAVVY = "https://github.com/SvshSingh/codesavvy";
 const REPO_REQUESTAPP = "https://github.com/SvshSingh/Request-App";
+const REPO_APIGEE = "https://github.com/SvshSingh/apigee-agent-gateway";
+const REPO_FLEETDATA = "https://github.com/SvshSingh/fleet-data-ai-platform";
+const REPO_FLEETBACKEND = "https://github.com/SvshSingh/fleet-management-backend";
+const REPO_TWIGGY = "https://github.com/SvshSingh/twiggy-genie";
+
+const OSS = [
+  {
+    repo: "fossasia/voxbento",
+    lang: "JavaScript",
+    what: "The live audio sender could not connect on a default setup, because it sent its WebRTC offer before any network candidates existed. It now waits for them.",
+    ref: "#1539",
+    href: "https://github.com/fossasia/voxbento/pull/1539",
+  },
+  {
+    repo: "OpenPrinting/libcupsfilters",
+    lang: "C",
+    what: "One wrong weight in the RGB color-cube interpolation made more than half of the sampled colors too dark or too light.",
+    ref: "#498",
+    href: "https://github.com/OpenPrinting/libcupsfilters/pull/498",
+  },
+  {
+    repo: "spdx/ntia-conformance-checker",
+    lang: "Python",
+    what: "The BSI source code check accepted any external reference. It now requires a source artifact or repository link.",
+    ref: "#515",
+    href: "https://github.com/spdx/ntia-conformance-checker/pull/515",
+  },
+  {
+    repo: "schemalabz/opencouncil",
+    lang: "TypeScript",
+    what: "Shared images that fail to render return a clean error instead of a dropped connection, plus fixes to council decision pages.",
+    ref: "4 PRs",
+    href: "https://github.com/schemalabz/opencouncil/pulls?q=is%3Apr+is%3Amerged+author%3ASvshSingh",
+  },
+  {
+    repo: "scikit-hep/histoprint",
+    lang: "Python",
+    what: "Histograms with negative bins drew bars past the edge of the plot and over each other.",
+    ref: "#195",
+    href: "https://github.com/scikit-hep/histoprint/pull/195",
+  },
+  {
+    repo: "edulinq/lms-toolkit",
+    lang: "Python",
+    what: "A duplicated name silently picked the first matching student or group. It now raises an error.",
+    ref: "#60",
+    href: "https://github.com/edulinq/lms-toolkit/pull/60",
+  },
+  {
+    repo: "KathiraveluLab/DREAMS",
+    lang: "Python",
+    what: "The profile page crashed on posts without a sentiment, plus a chart label and test isolation fix.",
+    ref: "3 PRs",
+    href: "https://github.com/KathiraveluLab/DREAMS/pulls?q=is%3Apr+is%3Amerged+author%3ASvshSingh",
+  },
+  {
+    repo: "mxsm/rocketmq-rust",
+    lang: "Rust",
+    what: "Corrected documentation that described two separate counter updates as one atomic step.",
+    ref: "#14867",
+    href: "https://github.com/mxsm/rocketmq-rust/pull/14867",
+  },
+];
 
 export default function Home() {
   return (
@@ -43,7 +106,7 @@ export default function Home() {
             <div className="hero-left">
               <div className="hero-eyebrow">
                 <span className="dot" /> Ranchi, India
-                <span className="dot" /> <b>Open to SDE roles</b>
+                <span className="dot" /> <b>Open to Backend and SDE roles</b>
               </div>
               <h1 className="hero-name">
                 Sourav <span className="grad-text">Singh</span>
@@ -112,8 +175,8 @@ export default function Home() {
               <p>
                 I completed my{" "}
                 <b>IMSc in Mathematics &amp; Computing</b> at BIT Mesra in June
-                2026 and I&apos;m looking for roles where I can go deep on
-                infrastructure, AI systems, or product engineering.
+                2026 and I&apos;m looking for backend and software engineering
+                roles where I can go deep on infrastructure and AI systems.
               </p>
             </Reveal>
             <Reveal className="pillars">
@@ -204,9 +267,10 @@ export default function Home() {
                     </li>
                     <li>
                       Shipped <b>14+ merged PRs</b> to production, engineered{" "}
-                      <b>80+ end-to-end UI tests</b> in C#/NUnit, and migrated
-                      legacy Knockout.js templates to React while improving
-                      WCAG/ARIA accessibility.
+                      <b>80+ end-to-end UI tests</b> in C#/NUnit, and built Claude
+                      Code Skills that automate test authoring. Contributed to
+                      the Knockout.js to React migration and its WCAG/ARIA
+                      accessibility.
                     </li>
                   </ul>
                   <div className="taglist jtags">
@@ -342,8 +406,8 @@ export default function Home() {
                   validation against Let&apos;s Encrypt&apos;s Pebble CA.
                 </p>
                 <p className="pdesc">
-                  A two-pass <b>TLS probe</b> reads expired and self-signed
-                  certificates, verifies handshake rejects, and feeds a
+                  A two-pass <b>TLS probe</b> reads the expired and self-signed
+                  certificates that a verifying handshake rejects, and feeds a
                   deterministic <b>X.509 risk engine</b> that scores expiry
                   urgency and hygiene independently.
                 </p>
@@ -408,7 +472,7 @@ export default function Home() {
             <div className="proj">
               <div className="pbody">
                 <div className="kick mono">
-                  <span>◆ Featured</span> · May 2025
+                  <span>◆ Featured</span> · Sep 2026
                 </div>
                 <h3>MCP-X</h3>
                 <p className="pdesc">
@@ -472,6 +536,140 @@ export default function Home() {
                   <div className="st">
                     <div className="v">event-sourced</div>
                     <div className="k">replay engine</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </Reveal>
+
+          <Reveal>
+            <div className="proj alt">
+              <div className="pbody">
+                <div className="kick mono">
+                  <span>◆ Featured</span> · Dec 2026
+                </div>
+                <h3>Apigee Agent Gateway</h3>
+                <p className="pdesc">
+                  An <b>API gateway for AI agents</b>. Apigee sits in front of
+                  two APIs and an LLM endpoint, and decides what each agent may
+                  call, how often, how many model tokens it may use, and which
+                  customer data it sees.
+                </p>
+                <p className="pdesc">
+                  <b>OAuth 2.0</b> scopes per agent, signed one-minute{" "}
+                  <b>JWTs</b> to the backends, LLM token quotas, prompt caching
+                  and custom Java and JavaScript policies that redact personal
+                  data. The backends deploy to <b>Kubernetes</b> with Terraform
+                  in CI.
+                </p>
+                <div className="chips">
+                  <span className="chip">
+                    <span className="cn">25</span> tests on Apigee&apos;s runtime
+                  </span>
+                  <span className="chip">
+                    <span className="cn">31 ms</span> median overhead
+                  </span>
+                </div>
+                <div className="plinks">
+                  <a href={REPO_APIGEE} target="_blank" rel="noopener">
+                    <GitHub width={15} height={15} /> Source
+                  </a>
+                </div>
+              </div>
+              <div className="pvis">
+                <div className="code-card">
+                  <div className="cline">
+                    <span className="c"># the gateway decides, not the agent</span>
+                  </div>
+                  <div className="cline">
+                    <span className="k">reader-agent</span>{"   "}read robots, orders
+                  </div>
+                  <div className="cline">
+                    <span className="k">operator-agent</span> + command robots
+                  </div>
+                  <div className="cline">
+                    <span className="k">support-agent</span>{"  "}+ contact details
+                  </div>
+                  <div className="cline">
+                    <span className="k">trial-agent</span>{"    "}100 LLM tokens/min
+                  </div>
+                </div>
+                <div className="stat-tiles">
+                  <div className="st">
+                    <div className="v">30 ms</div>
+                    <div className="k">cached LLM prompt</div>
+                  </div>
+                  <div className="st">
+                    <div className="v">MCP</div>
+                    <div className="k">tools for every agent</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </Reveal>
+
+          <Reveal>
+            <div className="proj">
+              <div className="pbody">
+                <div className="kick mono">
+                  <span>◆ Featured</span> · Dec 2026
+                </div>
+                <h3>Fleet Data &amp; AI Platform</h3>
+                <p className="pdesc">
+                  A <b>telemetry data platform</b> for a simulated robot fleet:
+                  an <b>Apache Beam</b> pipeline that validates, de-duplicates
+                  and windows events, a partitioned <b>BigQuery</b> warehouse,
+                  and an API that answers questions with checked SQL.
+                </p>
+                <p className="pdesc">
+                  Partitioning and clustering cut the data scanned per query by
+                  87–99%. A <b>BigQuery ML</b> model warned of 52 of 68
+                  simulated breakdowns in the hour before they happened. The
+                  pipeline and API run locally and in CI.
+                </p>
+                <div className="chips">
+                  <span className="chip">
+                    <span className="cn">1.27M</span> simulated events
+                  </span>
+                  <span className="chip">
+                    <span className="cn">62</span> tests
+                  </span>
+                </div>
+                <div className="plinks">
+                  <a href={REPO_FLEETDATA} target="_blank" rel="noopener">
+                    <GitHub width={15} height={15} /> Source
+                  </a>
+                </div>
+              </div>
+              <div className="pvis">
+                <div className="code-card">
+                  <div className="cline">
+                    <span className="c"># one robot, one day</span>
+                  </div>
+                  <div className="cline">
+                    plain table{"    "}<span className="s">35.5 MB</span> scanned
+                  </div>
+                  <div className="cline">
+                    partitioned{"    "}<span className="s">0.4 MB</span> scanned
+                  </div>
+                  <div className="cline">
+                    <span className="c"># whole fleet, seven days</span>
+                  </div>
+                  <div className="cline">
+                    plain table{"    "}<span className="s">25.3 MB</span> scanned
+                  </div>
+                  <div className="cline">
+                    partitioned{"    "}<span className="s">3.2 MB</span> scanned
+                  </div>
+                </div>
+                <div className="stat-tiles">
+                  <div className="st">
+                    <div className="v">98.9%</div>
+                    <div className="k">less data scanned</div>
+                  </div>
+                  <div className="st">
+                    <div className="v">52 / 68</div>
+                    <div className="k">breakdowns flagged</div>
                   </div>
                 </div>
               </div>
@@ -692,6 +890,37 @@ export default function Home() {
           </Reveal>
 
           <Reveal className="more-grid">
+            <a className="mini" href={REPO_TWIGGY} target="_blank" rel="noopener">
+              <div className="top">
+                <Brain width={20} height={20} />
+                <ArrowUpRight width={16} height={16} />
+              </div>
+              <h4>Twiggy Genie</h4>
+              <p>
+                Order food by chat or from any MCP client. Diet, allergy, budget
+                and consent rules are enforced on the server, so no assistant
+                can talk its way past them.
+              </p>
+              <div className="mt">
+                <span className="tag">TypeScript</span>
+                <span className="tag">MCP</span>
+              </div>
+            </a>
+            <a className="mini" href={REPO_FLEETBACKEND} target="_blank" rel="noopener">
+              <div className="top">
+                <Terminal width={20} height={20} />
+                <ArrowUpRight width={16} height={16} />
+              </div>
+              <h4>Fleet Telemetry Backend</h4>
+              <p>
+                MQTT telemetry from eight simulated robots, held as one versioned
+                state and served over WebSocket and REST that always agree.
+              </p>
+              <div className="mt">
+                <span className="tag">FastAPI</span>
+                <span className="tag">MQTT</span>
+              </div>
+            </a>
             <a className="mini" href={REPO_INTERVIEWIO} target="_blank" rel="noopener">
               <div className="top">
                 <Brain width={20} height={20} />
@@ -744,7 +973,7 @@ export default function Home() {
                 <GitHub width={20} height={20} />
                 <ArrowUpRight width={16} height={16} />
               </div>
-              <h4>30+ repositories</h4>
+              <h4>More on GitHub</h4>
               <p>
                 Explore the rest of my open-source work, experiments and course
                 projects on GitHub.
@@ -756,17 +985,53 @@ export default function Home() {
           </Reveal>
         </section>
 
+        {/* OPEN SOURCE */}
+        <section id="opensource">
+          <Reveal className="sec-head">
+            <div className="eyebrow mono">04 — Open source</div>
+            <h2>Fixes merged upstream.</h2>
+            <p>
+              13 pull requests merged across 8 projects in December 2026.
+            </p>
+          </Reveal>
+          <Reveal className="oss-list">
+            {OSS.map((o) => (
+              <a className="oss" key={o.repo} href={o.href} target="_blank" rel="noopener">
+                <span className="oss-repo">
+                  {o.repo}
+                  <span className="oss-lang">{o.lang}</span>
+                </span>
+                <span className="oss-what">{o.what}</span>
+                <span className="oss-ref">
+                  {o.ref} <ArrowUpRight width={14} height={14} />
+                </span>
+              </a>
+            ))}
+          </Reveal>
+          <p className="oss-note">
+            In review: fixes to Google&apos;s{" "}
+            <a href="https://github.com/apigee/apigeelint/pulls?q=is%3Apr+author%3ASvshSingh" target="_blank" rel="noopener">
+              apigeelint
+            </a>{" "}
+            and{" "}
+            <a href="https://github.com/googleapis/google-cloud-python/pulls?q=is%3Apr+author%3ASvshSingh" target="_blank" rel="noopener">
+              BigQuery Python client
+            </a>
+            .
+          </p>
+        </section>
+
         {/* SKILLS */}
         <section id="skills">
           <Reveal className="sec-head">
-            <div className="eyebrow mono">04 — Skills</div>
+            <div className="eyebrow mono">05 — Skills</div>
             <h2>The toolbox.</h2>
           </Reveal>
           <div className="skills-grid">
             <Reveal className="skillcard">
               <h4>Languages</h4>
               <div className="chips2">
-                {["C++", "Python", "Java", "JavaScript", "TypeScript", "SQL"].map((s) => (
+                {["C++", "Python", "Java", "C#", "JavaScript", "TypeScript", "SQL"].map((s) => (
                   <span className="s-chip" key={s}>{s}</span>
                 ))}
               </div>
@@ -774,7 +1039,7 @@ export default function Home() {
             <Reveal className="skillcard">
               <h4>Frameworks &amp; Libraries</h4>
               <div className="chips2">
-                {["React.js", "Node.js", "FastAPI", "ASP.NET Core", "Zod", "Vitest", "NUnit"].map((s) => (
+                {["React.js", "Node.js", "FastAPI", "ASP.NET Core", "GraphQL", "Apache Beam", "Zod", "Vitest", "NUnit"].map((s) => (
                   <span className="s-chip" key={s}>{s}</span>
                 ))}
               </div>
@@ -782,7 +1047,7 @@ export default function Home() {
             <Reveal className="skillcard">
               <h4>AI / ML</h4>
               <div className="chips2">
-                {["MCP", "Multi-Agent Orchestration", "RAG", "LangChain", "NLP", "Deep Learning", "Hugging Face", "Kaggle"].map((s) => (
+                {["MCP", "Multi-Agent Orchestration", "LLM Evaluation", "RAG", "LangChain", "NLP", "Deep Learning", "Hugging Face", "Kaggle"].map((s) => (
                   <span className="s-chip" key={s}>{s}</span>
                 ))}
               </div>
@@ -790,7 +1055,7 @@ export default function Home() {
             <Reveal className="skillcard">
               <h4>Infra, Cloud &amp; Tools</h4>
               <div className="chips2">
-                {["Docker", "Kubernetes", "AWS EC2", "GCP", "PostgreSQL", "MongoDB", "GitHub Actions", "Splunk", "Claude Code"].map((s) => (
+                {["Docker", "Kubernetes", "Terraform", "Apigee", "GCP", "BigQuery", "AWS EC2", "PostgreSQL", "MongoDB", "GitHub Actions", "Splunk", "Claude Code"].map((s) => (
                   <span className="s-chip" key={s}>{s}</span>
                 ))}
               </div>
@@ -828,6 +1093,24 @@ export default function Home() {
               <ul className="ach-list">
                 <li>
                   <span className="ico">
+                    <GitHub width={18} height={18} />
+                  </span>
+                  <span>
+                    Member of the <b>FOSSASIA</b> GitHub organization, through
+                    CodeHeat.
+                  </span>
+                </li>
+                <li>
+                  <span className="ico">
+                    <Brain width={18} height={18} />
+                  </span>
+                  <span>
+                    <b>LLM evaluation</b> for Outlier and Snorkel AI: rated
+                    LLM-written code and multi-step agent runs against rubrics.
+                  </span>
+                </li>
+                <li>
+                  <span className="ico">
                     <Trophy width={18} height={18} />
                   </span>
                   <span>
@@ -861,10 +1144,10 @@ export default function Home() {
         {/* CONTACT */}
         <section id="contact">
           <Reveal className="contact-card">
-            <div className="eyebrow mono">05 — Contact</div>
+            <div className="eyebrow mono">06 — Contact</div>
             <h2>Let&apos;s build something.</h2>
             <p>
-              I&apos;m open to SDE and AI-systems roles, and always happy to talk
+              I&apos;m open to backend and SDE roles, and always happy to talk
               about low-latency systems, agents, or anything technical. My inbox
               is open.
             </p>
