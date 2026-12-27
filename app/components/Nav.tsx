@@ -8,6 +8,7 @@ const SECTIONS = [
   { id: "about", label: "About" },
   { id: "experience", label: "Experience" },
   { id: "projects", label: "Projects" },
+  { id: "opensource", label: "Open source" },
   { id: "skills", label: "Skills" },
   { id: "contact", label: "Contact" },
 ];
@@ -60,12 +61,16 @@ export default function Nav() {
             </div>
             <div className="nav-right">
               <button
-                className="icon-btn"
-                aria-label="Toggle theme"
-                title="Toggle theme"
+                className="theme-switch"
+                role="switch"
+                aria-checked={!isLight}
+                aria-label="Dark mode"
+                title={isLight ? "Switch to dark mode" : "Switch to light mode"}
                 onClick={() => setTheme(isLight ? "dark" : "light")}
               >
-                {isLight ? <Moon width={18} height={18} /> : <Sun width={18} height={18} />}
+                <Sun width={15} height={15} />
+                <Moon width={15} height={15} />
+                <span className="knob" />
               </button>
               <a className="btn btn-primary" href="/resume.pdf" target="_blank" rel="noopener">
                 Résumé

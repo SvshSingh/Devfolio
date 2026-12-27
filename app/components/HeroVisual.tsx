@@ -62,7 +62,7 @@ export default function HeroVisual() {
       <div className="term-card">
         <div
           role="img"
-          aria-label="Terminal output from MCP-X: 492 tests passed with 98.9% coverage, evaluation harness 14 of 15 scenarios passing, and a demo run that succeeded in 251 milliseconds."
+          aria-label="Terminal output from MCP-X: 492 tests passed with 98.9% coverage, evaluation harness 14 of 15 scenarios passing, and an offline demo run on recorded fixtures that succeeded in 251 milliseconds."
         >
           <div className="term-bar" aria-hidden="true">
             <span className="td r" />
@@ -87,8 +87,9 @@ export default function HeroVisual() {
               {"  "}capability F1 0.99 · step efficiency 0.98
             </div>
             <div className="tl" style={{ ["--i" as string]: 5 }}>
-              <span className="prompt">$</span> npm run execute -- &quot;post a
-              summary of today&apos;s top HN story to Twitter&quot;
+              <span className="prompt">$</span> PLANNER_MODE=fixture npm run execute
+              -- &quot;post a summary of today&apos;s top HN story to
+              Twitter&quot;
             </div>
             <div className="tl dim" style={{ ["--i" as string]: 6 }}>
               {"  "}plan: 6 tasks in 5 waves
@@ -115,12 +116,12 @@ export default function HeroVisual() {
       </div>
       <div className="metric-row">
         <div className="metric">
-          <div className="n">960+</div>
+          <div className="n">1,000+</div>
           <div className="l">tests written</div>
         </div>
         <div className="metric">
-          <div className="n">98.9%</div>
-          <div className="l">peak coverage</div>
+          <div className="n">13</div>
+          <div className="l">merged OSS PRs</div>
         </div>
         <div className="metric">
           <div className="n">750+</div>
