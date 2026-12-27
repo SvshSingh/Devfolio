@@ -73,7 +73,7 @@ header{position:sticky;top:0;z-index:50}
   background:var(--grad);color:#0a0c11;font-family:var(--display);font-weight:800;font-size:15px;box-shadow:0 6px 16px -6px var(--accent-ring)}
 :root[data-theme="light"] .brand .mark{color:#fff}
 .nav-links{display:flex;align-items:center;gap:4px}
-.nav-links a{padding:8px 13px;border-radius:999px;color:var(--muted);font-size:14px;font-weight:500;transition:color .2s,background .2s}
+.nav-links a{white-space:nowrap;padding:8px 13px;border-radius:999px;color:var(--muted);font-size:14px;font-weight:500;transition:color .2s,background .2s}
 .nav-links a .idx{font-family:var(--code);font-size:11px;color:var(--accent);margin-right:6px;opacity:.85}
 .nav-links a:hover{color:var(--text);background:var(--accent-soft)}
 .nav-links a.active{color:var(--text);background:var(--accent-soft)}
@@ -272,7 +272,7 @@ footer{border-top:1px solid var(--border);margin-top:70px;padding:30px 0 46px}
 @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
 
 .hero-grid>*,.about-grid>*,.proj>*,.job>*,.two>*,.more-grid>*,.skills-grid>*,.pillars>*,.timeline>*,.stat-tiles>*{min-width:0}
-@media (max-width:1040px){
+@media (max-width:1100px){
   .nav-links{display:none}
   .hamb{display:grid}
 }
